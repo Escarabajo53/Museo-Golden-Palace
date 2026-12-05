@@ -1,11 +1,96 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Museo Golden Palace</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Museo Golden Palace</h1>
-    <p>Bienvenidos a nuestro museo virtual.</p>
+
+    <!-- ENCABEZADO -->
+    <!-- <header>
+        <div class="logo">GOLDEN PALACE</div>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#historia">Nosotros</a>
+            <a href="#galeria">Galería</a>
+            <a href="#video">Recorrido</a>
+        </nav>
+    </header> -->
+
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <p class="subtitle">BIENVENIDOS A</p>
+            <h1>MUSEO<br>GOLDEN PALACE</h1>
+            <p>Un espacio dedicado al arte, la cultura y la historia.</p>
+            <a href="#historia" class="btn">CONOCER MÁS</a>
+        </div>
+    </section>
+
+    <!-- INFORMACIÓN -->
+    <section class="historia" id="historia">
+        <h2>Sobre nuestro museo</h2>
+        <div class="linea"></div>
+
+        <p>
+            El Museo Golden Palace es un espacio cultural dedicado
+            a la conservación, exposición y difusión del patrimonio
+            artístico e histórico.
+        </p>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="galeria" id="galeria">
+        <h2>Nuestras exposiciones</h2>
+        <div class="linea"></div>
+
+        <div class="gallery-container">
+
+            <div class="gallery-item">
+                <img src="Imagenes/museo1.jpg" alt="Exposición 1">
+                <h3>Exposición I</h3>
+                <p>Descubre nuestra primera colección.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="Imagenes/museo2.jpg" alt="Exposición 2">
+                <h3>Exposición II</h3>
+                <p>Un recorrido por el arte y la cultura.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="Imagenes/museo3.jpg" alt="Exposición 3">
+                <h3>Exposición III</h3>
+                <p>Conoce nuevas piezas y colecciones.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="video-section" id="video">
+        <h2>Recorrido virtual</h2>
+        <div class="linea"></div>
+
+        <p>Conoce nuestras instalaciones a través de este recorrido.</p>
+
+        <video controls>
+            <source src="Videos/recorrido.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+        </video>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <h3>GOLDEN PALACE</h3>
+        <p>Un espacio para descubrir y preservar la cultura.</p>
+        <p class="copyright">© 2026 Museo Golden Palace</p>
+    </footer>
+
 </body>
 </html>
